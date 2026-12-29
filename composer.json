@@ -14,7 +14,7 @@
 	"require": {
 		"php": ">=7.4 || ^8.0",
 		"nette/di": "^3.0.12",
-		"nette/utils": "^3.0"
+		"nette/utils": "^3.2.11"
 	},
 	"require-dev": {
 		"nette/tester": "@dev"
